@@ -20,5 +20,5 @@ People.Run=function(){
 People.prototype.IntroduceChinese=function(){
   alert("我的名字是"+this.name);
 }
-
+转自：http://www.cnblogs.com/yjf512/archive/2011/06/03/2071914.html
 
